@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zune</title>
+    <link rel="stylesheet" href="src/popup/popup.css" />
+    <script src="src/popup/popup.js" defer></script>
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header class="brand-header">
+        <div>
+          <p class="eyebrow">VIDEO MOMENTS</p>
+          <h1>Zune</h1>
+        </div>
+        <span class="status-badge">Ready</span>
+      </header>
+
+      <section class="video-card" aria-labelledby="video-heading">
+        <p class="section-label" id="video-heading">CURRENT VIDEO</p>
+        <p class="video-title">YouTube video detection will be available soon.</p>
+        <div class="time-row">
+          <span>Current <strong>--:--</strong></span>
+          <span>Duration <strong>--:--</strong></span>
+        </div>
+      </section>
+
+      <section class="capture-card" aria-labelledby="capture-heading">
+        <p class="section-label" id="capture-heading">CAPTURE RANGE</p>
+        <div class="input-row">
+          <label>
+            <span>Start</span>
+            <input type="text" placeholder="00:00" disabled />
+          </label>
+          <label>
+            <span>End</span>
+            <input type="text" placeholder="00:00" disabled />
+          </label>
+        </div>
+        <button class="primary-button" type="button" disabled>
+          Create clip
+        </button>
+      </section>
+
+      <section class="history-section" aria-labelledby="history-heading">
+        <div class="section-heading">
+          <p class="section-label" id="history-heading">SAVED CLIPS</p>
+          <span class="muted-text">0 clips</span>
+        </div>
+        <p class="empty-state">Your saved moments will appear here.</p>
+      </section>
+    </main>
+  </body>
+</html>

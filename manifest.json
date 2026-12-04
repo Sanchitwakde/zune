@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Zune",
+  "version": "0.1.0",
+  "description": "Capture and bookmark moments from YouTube videos.",
+  "permissions": [
+    "tabs"
+  ],
+  "background": {
+  "service_worker": "src/background/background.js"
+},
+  "action": {
+    "default_title": "Open Zune",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://youtube.com/*",
+        "https:m.youtube.com/*"
+      ],
+      "js": [
+        "src/content/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
